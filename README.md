@@ -39,17 +39,6 @@ proyek-uas-web1-absen04/
 │   └── divisi.json     # Sumber data divisi organisasi untuk AJAX
 └── README.md           # Dokumentasi proyek
 ```
-
-## Petunjuk Menjalankan Website
-Karena website ini menggunakan fitur **AJAX (`$.ajax()`)** untuk membaca file lokal `data/divisi.json`, jalankan melalui web server lokal agar tidak terblokir kebijakan CORS browser:
-1. Buka folder proyek di **Visual Studio Code**.
-2. Pasang ekstensi **Live Server**, lalu klik kanan pada `index.html` dan pilih **Open with Live Server**.
-3. Alternatif melalui terminal Python:
-   ```bash
-   python3 -m http.server 8000
-   ```
-   Lalu buka `http://localhost:8000` di browser.
-
 ## Tautan Website (GitHub Pages)
 - **Live Website**: [Tempelkan tautan GitHub Pages Anda di sini]
 
