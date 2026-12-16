@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HMSI Unpam Serang — Pendaftaran Anggota Organisasi</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Library jQuery via CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <!-- HEADER & NAVIGASI UTAMA (Elemen Semantik) -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi Utama">
+      <a href="#beranda" class="brand nav-page-trigger" data-page="beranda">
+        <span class="brand-badge" aria-hidden="true">HMSI</span>
+        <span class="brand-text">
+          <strong>HMSI</strong>
+          <small>Unpam Kampus Serang</small>
+        </span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#beranda" class="nav-link active" data-page="beranda">Beranda</a></li>
+        <li><a href="#tentang" class="nav-link" data-page="tentang">Tentang</a></li>
+        <li><a href="#persyaratan" class="nav-link" data-page="persyaratan">Persyaratan</a></li>
+        <li><a href="#divisi" class="nav-link" data-page="divisi">Divisi</a></li>
+        <li><a href="#daftar" class="nav-link" data-page="daftar">Daftar</a></li>
+        <li>
+          <a href="#daftar-anggota" class="nav-link" data-page="daftar-anggota">
+            Daftar Anggota <span class="nav-badge" id="nav-member-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- KONTEN UTAMA (MULTI-PAGE VIEW NAVIGATION) -->
+  <main class="main-content">
+    <!-- PAGE 1: BERANDA -->
+    <section id="page-beranda" class="page-view active" data-page="beranda">
+      <div class="hero-banner">
+        <div class="hero container">
+          <div class="hero-content">
+            <span class="hero-pill">Open Recruitment Periode 2026/2027</span>
+            <h1>Portal Pendaftaran Anggota Organisasi HMSI</h1>
+            <p>
+              Wadah resmi pengembangan kompetensi teknologi informasi, kepemimpinan, dan kolaborasi
+              mahasiswa Program Studi Sistem Informasi S-1 Universitas Pamulang Kampus Serang.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary nav-page-trigger" data-page="daftar">Daftar Sekarang</button>
+              <button type="button" class="btn btn-outline nav-page-trigger" data-page="divisi">Jelajahi Divisi</button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <strong id="stat-divisi">5</strong>
+                <span>Divisi Aktif</span>
+              </div>
+              <div class="stat-item">
+                <strong id="stat-pendaftar">0</strong>
+                <span>Pendaftar Terdata</span>
+              </div>
+              <div class="stat-item">
+                <strong>100%</strong>
+                <span>Gratis &amp; Terbuka</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Media Pendukung (Ilustrasi SVG Vektor) -->
+          <figure class="hero-media">
+            <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi kolaborasi anggota organisasi mahasiswa">
+              <defs>
+                <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#eff6ff" />
+                  <stop offset="100%" stop-color="#dbeafe" />
+                </linearGradient>
+              </defs>
+              <rect x="16" y="16" width="448" height="328" rx="24" fill="url(#bgGrad)" />
+              <rect x="52" y="48" width="376" height="240" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+              <rect x="52" y="48" width="376" height="36" rx="14" fill="#1e3a8a" />
+              <circle cx="76" cy="66" r="5" fill="#f87171" />
+              <circle cx="94" cy="66" r="5" fill="#fbbf24" />
+              <circle cx="112" cy="66" r="5" fill="#34d399" />
+              <text x="136" y="71" fill="#ffffff" font-size="13" font-family="sans-serif" font-weight="bold">Portal Anggota HMSI</text>
+              <rect x="76" y="106" width="150" height="84" rx="10" fill="#f1f5f9" />
+              <circle cx="112" cy="138" r="18" fill="#1e3a8a" />
+              <path d="M90 176 C90 160, 134 160, 134 176" fill="#3b82f6" />
+              <rect x="142" y="124" width="68" height="10" rx="5" fill="#94a3b8" />
+              <rect x="142" y="142" width="52" height="8" rx="4" fill="#cbd5e1" />
+              <rect x="142" y="160" width="60" height="14" rx="7" fill="#f59e0b" />
+              <rect x="246" y="106" width="158" height="156" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+              <rect x="264" y="124" width="122" height="12" rx="6" fill="#1e3a8a" opacity="0.85" />
+              <rect x="264" y="148" width="100" height="10" rx="5" fill="#cbd5e1" />
+              <rect x="264" y="168" width="114" height="10" rx="5" fill="#cbd5e1" />
+              <rect x="264" y="188" width="88" height="10" rx="5" fill="#cbd5e1" />
+              <rect x="264" y="216" width="122" height="28" rx="8" fill="#10b981" />
+              <text x="325" y="235" text-anchor="middle" fill="#ffffff" font-size="12" font-family="sans-serif" font-weight="bold">Terdaftar Aktif</text>
+              <rect x="76" y="206" width="150" height="56" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5" />
+              <text x="151" y="230" text-anchor="middle" fill="#92400e" font-size="12" font-family="sans-serif" font-weight="bold">5 Divisi Unggulan</text>
+              <text x="151" y="248" text-anchor="middle" fill="#b45309" font-size="11" font-family="sans-serif">Siap Berkarya Bersama</text>
+            </svg>
+            <figcaption class="sr-only">Ilustrasi portal pendaftaran anggota HMSI Universitas Pamulang Kampus Serang</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Akses Cepat Halaman -->
+      <div class="section container">
+        <div class="section-header">
+          <span class="section-tag">Akses Cepat</span>
+          <h2>Alur Pendaftaran Anggota Baru</h2>
+          <p>Pilih menu navigasi di atas atau ikuti langkah di bawah untuk melihat informasi dan mendaftar.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card info-card">
+            <div class="card-icon" aria-hidden="true">1</div>
+            <h3>Pelajari Organisasi &amp; Syarat</h3>
+            <p>Kenali visi-misi HMSI serta persyaratan calon anggota sebelum memilih divisi minat Anda.</p>
+            <button type="button" class="btn btn-outline-dark btn-sm card-action nav-page-trigger" data-page="persyaratan">Lihat Persyaratan</button>
+          </article>
+          <article class="card info-card">
+            <div class="card-icon" aria-hidden="true">2</div>
+            <h3>Pilih Divisi &amp; Isi Formulir</h3>
+            <p>Lihat kuota serta program kerja masing-masing divisi, lalu isi formulir pendaftaran secara daring.</p>
+            <button type="button" class="btn btn-outline-dark btn-sm card-action nav-page-trigger" data-page="daftar">Buka Halaman Daftar</button>
+          </article>
+          <article class="card info-card">
+            <div class="card-icon" aria-hidden="true">3</div>
+            <h3>Cek Daftar Anggota</h3>
+            <p>Pantau data calon anggota yang telah terdaftar, cari berdasarkan nama/NIM, atau kelola data Anda.</p>
+            <button type="button" class="btn btn-outline-dark btn-sm card-action nav-page-trigger" data-page="daftar-anggota">Lihat Daftar Anggota</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: TENTANG ORGANISASI -->
+    <section id="page-tentang" class="page-view section container" data-page="tentang" style="display: none;">
+      <div class="section-header">
+        <span class="section-tag">Profil Organisasi</span>
+        <h2>Tentang HMSI Unpam Serang</h2>
+        <p>
+          Himpunan Mahasiswa Sistem Informasi (HMSI) merupakan organisasi kemahasiswaan tingkat
+          program studi yang menjembatani aspirasi mahasiswa, inovasi teknologi, serta kegiatan sosial kampus.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card info-card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>Visi Organisasi</h3>
+          <p>
+            Menjadi organisasi mahasiswa Sistem Informasi yang unggul, adaptif terhadap perkembangan teknologi,
+            profesional, dan berdampak nyata bagi lingkungan kampus maupun masyarakat.
+          </p>
+        </article>
+
+        <article class="card info-card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>Misi Utama</h3>
+          <p>
+            Menyelenggarakan pelatihan teknologi terapan, membangun jejaring kolaborasi antar mahasiswa,
+            serta memfasilitasi pengembangan soft skill dan kepemimpinan anggota.
+          </p>
+        </article>
+
+        <article class="card info-card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>Manfaat Bergabung</h3>
+          <p>
+            Mendapatkan pengalaman manajemen proyek, sertifikat kepanitiaan, portofolio kerja nyata,
+            mentoring akademik, serta relasi luas bersama alumni dan praktisi IT.
+          </p>
+        </article>
+      </div>
+
+      <div class="page-nav-footer">
+        <button type="button" class="btn btn-outline-dark nav-page-trigger" data-page="beranda">&larr; Kembali ke Beranda</button>
+        <button type="button" class="btn btn-primary nav-page-trigger" data-page="persyaratan">Lanjut ke Persyaratan &rarr;</button>
+      </div>
+    </section>
+
+    <!-- PAGE 3: PERSYARATAN & FAQ INTERAKTIF -->
+    <section id="page-persyaratan" class="page-view section container" data-page="persyaratan" style="display: none;">
+      <div class="section-header">
+        <span class="section-tag">Ketentuan Calon Anggota</span>
+        <h2>Persyaratan Pendaftaran &amp; Tanya Jawab</h2>
+        <p>Pastikan Anda memenuhi seluruh persyaratan di bawah ini sebelum mengisi formulir pendaftaran.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>Syarat Wajib Calon Anggota</h3>
+          <ul class="checklist">
+            <li>Mahasiswa aktif Program Studi Sistem Informasi S-1 Universitas Pamulang (Semester 1–7).</li>
+            <li>Memiliki komitmen tinggi untuk mengikuti kegiatan organisasi selama 1 periode kepengurusan.</li>
+            <li>Bersedia mengikuti sesi wawancara sesuai jadwal yang dipilih pada formulir.</li>
+            <li>Memiliki alamat email aktif dan nomor WhatsApp yang dapat dihubungi oleh panitia.</li>
+            <li>Mampu bekerja sama dalam tim serta menjunjung etika akademik dan organisasi.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Informasi &amp; FAQ (Klik untuk Buka/Tutup)</h3>
+          <div id="faq-list" class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Apakah pendaftaran ini dipungut biaya?</span>
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Tidak. Seluruh rangkaian pendaftaran hingga wawancara anggota baru gratis tanpa biaya apa pun.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Apakah harus sudah mahir pemrograman?</span>
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Tidak wajib mahir. Tersedia pelatihan rutin dari tingkat dasar dan divisi non-teknis seperti Humas, KWU, dan Pengmas.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Bagaimana alur setelah mengirim formulir?</span>
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Data Anda langsung masuk ke halaman Daftar Anggota, lalu koordinator divisi akan menghubungi via WhatsApp untuk konfirmasi wawancara.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="page-nav-footer">
+        <button type="button" class="btn btn-outline-dark nav-page-trigger" data-page="tentang">&larr; Tentang</button>
+        <button type="button" class="btn btn-primary nav-page-trigger" data-page="divisi">Lihat Divisi (AJAX) &rarr;</button>
+      </div>
+    </section>
+
+    <!-- PAGE 4: INFORMASI DIVISI (JQUERY AJAX DARI JSON) -->
+    <section id="page-divisi" class="page-view section container" data-page="divisi" style="display: none;">
+      <div class="section-header section-header-row">
+        <div>
+          <span class="section-tag">Data Dinamis JSON &amp; AJAX</span>
+          <h2>Pilihan Divisi Organisasi</h2>
+          <p>Data divisi di bawah ini diambil secara asinkron dari file <code>data/divisi.json</code> tanpa memuat ulang halaman.</p>
+        </div>
+        <button type="button" id="btn-reload-ajax" class="btn btn-secondary">
+          Muat Ulang Data Divisi (AJAX)
+        </button>
+      </div>
+
+      <div id="ajax-status" class="alert" role="status" aria-live="polite" style="display: none;"></div>
+
+      <div id="divisi-container" class="grid-3">
+        <!-- Diisi secara dinamis melalui $.ajax() -->
+      </div>
+
+      <div class="page-nav-footer">
+        <button type="button" class="btn btn-outline-dark nav-page-trigger" data-page="persyaratan">&larr; Persyaratan</button>
+        <button type="button" class="btn btn-primary nav-page-trigger" data-page="daftar">Lanjut ke Halaman Daftar &rarr;</button>
+      </div>
+    </section>
+
+    <!-- PAGE 5: FORMULIR PENDAFTARAN ANGGOTA -->
+    <section id="page-daftar" class="page-view section container" data-page="daftar" style="display: none;">
+      <div class="section-header">
+        <span class="section-tag">Formulir Input</span>
+        <h2>Formulir Pendaftaran Anggota Baru</h2>
+        <p>Kolom bertanda <span class="required">*</span> wajib diisi dengan data yang benar dan valid.</p>
+      </div>
+
+      <div class="form-wrapper card">
+        <div id="form-feedback" class="alert" role="alert" style="display: none;"></div>
+
+        <form id="registration-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap <span class="required">*</span></label>
+              <input type="text" id="nama" name="nama" placeholder="Contoh: Siti Aminah" required />
+              <small class="error-msg" id="error-nama"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="nim">NIM (Nomor Induk Mahasiswa) <span class="required">*</span></label>
+              <input type="text" id="nim" name="nim" placeholder="Contoh: 221011400123" required />
+              <small class="error-msg" id="error-nim"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Aktif <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="Contoh: nama@mahasiswa.unpam.ac.id" required />
+              <small class="error-msg" id="error-email"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="telepon">Nomor Telepon / WhatsApp <span class="required">*</span></label>
+              <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 081234567890" required />
+              <small class="error-msg" id="error-telepon"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="semester">Semester Saat Ini <span class="required">*</span></label>
+              <select id="semester" name="semester" required>
+                <option value="">-- Pilih Semester --</option>
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+                <option value="5">Semester 5</option>
+                <option value="6">Semester 6</option>
+                <option value="7">Semester 7</option>
+              </select>
+              <small class="error-msg" id="error-semester"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="divisi-select">Divisi Minat <span class="required">*</span></label>
+              <select id="divisi-select" name="divisi" required>
+                <option value="">-- Pilih Divisi --</option>
+                <option value="Pengembangan Teknologi & Web">Pengembangan Teknologi &amp; Web</option>
+                <option value="Hubungan Masyarakat & Media">Hubungan Masyarakat &amp; Media</option>
+                <option value="Akademik & Penalaran Ilmiah">Akademik &amp; Penalaran Ilmiah</option>
+                <option value="Kewirausahaan & Ekonomi Kreatif">Kewirausahaan &amp; Ekonomi Kreatif</option>
+                <option value="Pengabdian Masyarakat & Sosial">Pengabdian Masyarakat &amp; Sosial</option>
+              </select>
+              <small class="error-msg" id="error-divisi"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="jadwal">Jadwal Wawancara Pilihan <span class="required">*</span></label>
+              <input type="date" id="jadwal" name="jadwal" required />
+              <small class="error-msg" id="error-jadwal"></small>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="alasan">Alasan &amp; Motivasi Bergabung <span class="required">*</span></label>
+              <textarea id="alasan" name="alasan" rows="3" placeholder="Tuliskan motivasi Anda bergabung (minimal 15 karakter)..." required></textarea>
+              <small class="error-msg" id="error-alasan"></small>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Kirim Pendaftaran</button>
+            <button type="button" id="btn-reset-form" class="btn btn-outline-dark">Reset Formulir</button>
+            <button type="button" class="btn btn-secondary nav-page-trigger" data-page="daftar-anggota">Lihat Daftar Anggota &rarr;</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PAGE 6: DAFTAR ANGGOTA TERDAFTAR -->
+    <section id="page-daftar-anggota" class="page-view section container" data-page="daftar-anggota" style="display: none;">
+      <div class="section-header section-header-row">
+        <div>
+          <span class="section-tag">Pengelolaan Data</span>
+          <h2>Daftar Calon Anggota Terdaftar</h2>
+          <p>Data pendaftar disimpan dalam array &amp; <code>localStorage</code>. Anda dapat mencari, memfilter, melihat detail, atau menghapus data.</p>
+        </div>
+        <button type="button" class="btn btn-primary nav-page-trigger" data-page="daftar">
+          + Tambah Pendaftar Baru
+        </button>
+      </div>
+
+      <div class="card">
+        <div class="toolbar">
+          <div class="toolbar-search">
+            <label for="search-anggota" class="sr-only">Cari anggota berdasarkan nama atau NIM</label>
+            <input type="text" id="search-anggota" placeholder="Cari nama atau NIM pendaftar..." />
+          </div>
+
+          <div class="toolbar-filter">
+            <label for="filter-divisi" class="sr-only">Filter berdasarkan divisi</label>
+            <select id="filter-divisi">
+              <option value="ALL">Semua Divisi</option>
+              <option value="Pengembangan Teknologi & Web">Pengembangan Teknologi &amp; Web</option>
+              <option value="Hubungan Masyarakat & Media">Hubungan Masyarakat &amp; Media</option>
+              <option value="Akademik & Penalaran Ilmiah">Akademik &amp; Penalaran Ilmiah</option>
+              <option value="Kewirausahaan & Ekonomi Kreatif">Kewirausahaan &amp; Ekonomi Kreatif</option>
+              <option value="Pengabdian Masyarakat & Sosial">Pengabdian Masyarakat &amp; Sosial</option>
+            </select>
+          </div>
+
+          <button type="button" id="btn-reset-data" class="btn btn-secondary btn-sm">
+            Pulihkan Data Contoh
+          </button>
+        </div>
+
+        <div class="table-meta">
+          <span>Menampilkan <strong id="filtered-count">0</strong> dari <strong id="total-anggota">0</strong> pendaftar</span>
+        </div>
+
+        <div class="table-responsive">
+          <table id="anggota-table">
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Nama Lengkap</th>
+                <th>NIM</th>
+                <th>Email &amp; Telepon</th>
+                <th>Divisi Pilihan</th>
+                <th>Jadwal Wawancara</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="anggota-tbody">
+              <!-- Baris data dirender melalui JavaScript & jQuery -->
+            </tbody>
+          </table>
+        </div>
+
+        <p id="empty-state" class="empty-state" style="display: none;">
+          Belum ada data pendaftar yang sesuai dengan pencarian atau filter.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DETAIL ANGGOTA (jQuery fadeIn / fadeOut) -->
+  <div id="member-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" style="display: none;">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title">Detail Pendaftar Anggota</h3>
+        <button type="button" id="btn-close-modal" class="modal-close" aria-label="Tutup modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body">
+        <!-- Diisi dinamis oleh jQuery .html() -->
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER (Elemen Semantik) -->
+  <footer id="kontak" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>HMSI Unpam Serang</h3>
+        <p>
+          Program Studi Sistem Informasi S-1, Universitas Pamulang Kampus Serang.<br />
+          Jl. Raya Serang-Jakarta, Kalodran, Walantaka, Serang, Banten.
+        </p>
+      </div>
+      <div>
+        <h4>Kontak Sekretariat</h4>
+        <ul class="footer-links">
+          <li>Email: hmsi.serang@unpam.ac.id</li>
+          <li>WhatsApp: 0821-2422-5399</li>
+          <li>Ruang: Gedung SB Lt. 6 (SB.607)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navigasi Halaman</h4>
+        <ul class="footer-links">
+          <li><a href="#beranda" class="nav-page-trigger" data-page="beranda">Beranda</a></li>
+          <li><a href="#tentang" class="nav-page-trigger" data-page="tentang">Tentang Organisasi</a></li>
+          <li><a href="#divisi" class="nav-page-trigger" data-page="divisi">Divisi &amp; Proker</a></li>
+          <li><a href="#daftar" class="nav-page-trigger" data-page="daftar">Halaman Daftar</a></li>
+          <li><a href="#daftar-anggota" class="nav-page-trigger" data-page="daftar-anggota">Daftar Anggota</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 HMSI Universitas Pamulang Kampus Serang &mdash; Proyek UAS Pemrograman Web 1 (Absen 4).</p>
+    </div>
+  </footer>
+
+  <!-- Script Utama JavaScript & jQuery -->
+  <script src="js/app.js"></script>
+</body>
+</html>
