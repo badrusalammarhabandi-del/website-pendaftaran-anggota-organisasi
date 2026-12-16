@@ -3,7 +3,7 @@
 Proyek Ujian Akhir Semester (UAS) Mata Kuliah **Pemrograman Web 1** — Program Studi Sistem Informasi S-1, Universitas Pamulang Kampus Serang.
 
 ## Identitas Mahasiswa
-- Nama Lengkap Badrusalam Marhabandi
+- Nama: Badrusalam Marhabandi
 - NIM: 241091700208
 - Nomor Absensi: 4
 - Tema Proyek: Website Pendaftaran Anggota Organisasi
@@ -54,7 +54,7 @@ Karena website ini menggunakan fitur **AJAX (`$.ajax()`)** untuk membaca file lo
 - **Live Website**: [Tempelkan tautan GitHub Pages Anda di sini]
 
 ## Screenshot Tampilan Website
-- [Tambahkan screenshot tampilan desktop dan smartphone di sini]
+- ![Tampilan Beranda](data/Beranda.png)
 
 ## Tautan Video Tutorial
 - **Video Tutorial & Demonstrasi**: [Tempelkan tautan Google Drive / YouTube Unlisted Anda di sini]
