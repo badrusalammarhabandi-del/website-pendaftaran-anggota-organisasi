@@ -54,7 +54,9 @@ Karena website ini menggunakan fitur **AJAX (`$.ajax()`)** untuk membaca file lo
 - **Live Website**: [Tempelkan tautan GitHub Pages Anda di sini]
 
 ## Screenshot Tampilan Website
-- ![Tampilan Beranda](data/Beranda.png)
+![Tampilan Beranda](data/Beranda.png)
+![Tampilan Pendaftaran](data/Pendaftaran.png)
+![Tampilan Persyaratan](data/Persyaratan.png)
 
 ## Tautan Video Tutorial
 - **Video Tutorial & Demonstrasi**: [Tempelkan tautan Google Drive / YouTube Unlisted Anda di sini]
