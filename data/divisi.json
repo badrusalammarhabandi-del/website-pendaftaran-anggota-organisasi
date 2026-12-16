@@ -1,0 +1,76 @@
+{
+  "organisasi": "HMSI Universitas Pamulang Kampus Serang",
+  "periode": "2026/2027",
+  "divisi": [
+    {
+      "id": "DIV-01",
+      "nama": "Pengembangan Teknologi & Web",
+      "kode": "RISTEK",
+      "koordinator": "Rizky Pratama",
+      "kuota": 15,
+      "terisi": 8,
+      "deskripsi": "Berfokus pada pengembangan perangkat lunak, website organisasi, pelatihan coding, dan riset teknologi sistem informasi.",
+      "proker": [
+        "Bootcamp Web Programming Dasar",
+        "Pemeliharaan Portal HMSI",
+        "Klinik Koding Mahasiswa"
+      ]
+    },
+    {
+      "id": "DIV-02",
+      "nama": "Hubungan Masyarakat & Media",
+      "kode": "HUMAS",
+      "koordinator": "Nadia Kusuma",
+      "kuota": 12,
+      "terisi": 7,
+      "deskripsi": "Mengelola komunikasi eksternal, publikasi media sosial, desain grafis, dokumentasi kegiatan, dan kemitraan kampus.",
+      "proker": [
+        "Pengelolaan Instagram & YouTube HMSI",
+        "Buletin Digital Semester",
+        "Media Partner Event Kampus"
+      ]
+    },
+    {
+      "id": "DIV-03",
+      "nama": "Akademik & Penalaran Ilmiah",
+      "kode": "AKADEMIK",
+      "koordinator": "Fajar Nugroho",
+      "kuota": 10,
+      "terisi": 5,
+      "deskripsi": "Menyelenggarakan seminar, diskusi ilmiah, persiapan lomba karya tulis, dan pendampingan belajar mahasiswa baru.",
+      "proker": [
+        "Seminar Nasional Sistem Informasi",
+        "Kelompok Belajar UTS & UAS",
+        "Pendampingan Lomba UI/UX & Bisnis IT"
+      ]
+    },
+    {
+      "id": "DIV-04",
+      "nama": "Kewirausahaan & Ekonomi Kreatif",
+      "kode": "KWU",
+      "koordinator": "Siti Rahmawati",
+      "kuota": 10,
+      "terisi": 6,
+      "deskripsi": "Mengembangkan jiwa wirausaha mahasiswa melalui pengelolaan merchandise organisasi, bazar kampus, dan usaha digital.",
+      "proker": [
+        "Produksi & Penjualan Merchandise Resmi",
+        "Bazar Mahasiswa Sistem Informasi",
+        "Workshop Bisnis Digital UMKM"
+      ]
+    },
+    {
+      "id": "DIV-05",
+      "nama": "Pengabdian Masyarakat & Sosial",
+      "kode": "PENGMAS",
+      "koordinator": "Dimas Saputra",
+      "kuota": 12,
+      "terisi": 4,
+      "deskripsi": "Menggerakkan kegiatan sosial, literasi digital untuk masyarakat sekitar Serang, dan aksi tanggap bencana.",
+      "proker": [
+        "Pelatihan Komputer Dasar untuk Pelajar",
+        "Bakti Sosial & Donor Darah Kampus",
+        "HMSI Mengajar di Desa Mitra"
+      ]
+    }
+  ]
+}
