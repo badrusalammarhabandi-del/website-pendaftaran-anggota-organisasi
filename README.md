@@ -57,7 +57,7 @@ Karena website ini menggunakan fitur **AJAX (`$.ajax()`)** untuk membaca file lo
 ![Tampilan Beranda](data/Beranda.png)
 ![Tampilan Pendaftaran](data/Pendaftaran.png)
 ![Tampilan Persyaratan](data/Persyaratan.png)
-![Tampilan Handphone](data/Tampilan Handphone.png)
+![Tampilan Handphone](data/TampilanHandphone.png)
 
 ## Tautan Video Tutorial
 - **Video Tutorial & Demonstrasi**: [Tempelkan tautan Google Drive / YouTube Unlisted Anda di sini]
