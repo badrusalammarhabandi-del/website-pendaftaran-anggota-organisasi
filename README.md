@@ -49,4 +49,4 @@ proyek-uas-web1-absen04/
 ![Tampilan Handphone](data/TampilanHandphone.png)
 
 ## Tautan Video Tutorial
-- **Video Tutorial & Demonstrasi**: [Tempelkan tautan Google Drive / YouTube Unlisted Anda di sini]
+- **Video Tutorial & Demonstrasi**: [https://drive.google.com/drive/folders/1Q1kE35ToZu7NHCMQrccXoRxEyFh1HRCn?usp=sharing]
