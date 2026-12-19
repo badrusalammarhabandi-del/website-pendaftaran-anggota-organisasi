@@ -39,9 +39,6 @@ proyek-uas-web1-absen04/
 │   └── divisi.json     # Sumber data divisi organisasi untuk AJAX
 └── README.md           # Dokumentasi proyek
 ```
-## Tautan Website (GitHub Pages)
-- **Live Website**: [Tempelkan tautan GitHub Pages Anda di sini]
-
 ## Screenshot Tampilan Website
 ![Tampilan Beranda](data/Beranda.png)
 ![Tampilan Pendaftaran](data/Pendaftaran.png)
