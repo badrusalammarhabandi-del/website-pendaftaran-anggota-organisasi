@@ -27,6 +27,9 @@ Website ini merupakan portal informasi dan pendaftaran calon anggota baru **HMSI
 - **jQuery (v3.7.1 CDN)**: Selector ID/class/tag, `.text()`, `.html()`, `.val()`, `.append()`, `.remove()`, `.slideToggle()`, `.fadeIn()`, `.fadeOut()`, `.click()`, `.keyup()`, `.focus()`, `.blur()`, `.mouseenter()`, `.mouseleave()`, dan `.on()`.
 - **AJAX & JSON**: Pengambilan data asinkron dari `data/divisi.json` menggunakan `$.ajax()`.
 
+## Link github live
+- ** [https://badrusalammarhabandi-del.github.io/website-pendaftaran-anggota-organisasi/]
+  
 ## Struktur Folder Proyek
 ```text
 proyek-uas-web1-absen04/
